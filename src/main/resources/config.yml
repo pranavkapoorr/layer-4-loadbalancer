@@ -1,0 +1,21 @@
+loadBalancer:
+  port: 8080
+  strategy: "ROUND_ROBIN"
+
+healthCheck:
+  pingTimeoutMs: 800
+  monitorIntervalSec: 2
+
+backendServices:
+  - id: "svc-1"
+    host: "localhost"
+    port: 9001
+  - id: "svc-2"
+    host: "localhost"
+    port: 9002
+  - id: "svc-3"
+    host: "localhost"
+    port: 9003
+  - id: "svc-4"
+    host: "localhost"
+    port: 9004
